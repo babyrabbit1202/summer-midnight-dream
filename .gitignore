@@ -1,0 +1,3 @@
+.netlify/
+.system_generated/
+*.log
